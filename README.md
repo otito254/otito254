@@ -1,6 +1,8 @@
 # otito254
 
-Authorized offensive-security lab portfolio. Documented Hack The Box practice — writeups, proof-of-concept code, and stakeholder reports. Lab ranges only.
+Design direction: taken from the portfolio's DESIGN.md (terminal-status palette, ENERGY 2 / RHYTHM 2 / MOTION 1; evidence first, no marketing layer). See the design system at otito254/otito254cyber.
+
+Authorized offensive-security lab portfolio: documented Hack The Box practice, writeups, proof-of-concept code, and stakeholder reports. Lab ranges only.
 
 ## Status
 
@@ -36,12 +38,12 @@ VHDL backdoors, Gerber layer inspection, classical ciphers, per-character servic
 
 ## How I work
 
-1. **Reconnaissance** — Verify reachability, enumerate services, map the surface before touching anything.
-2. **Foothold** — Use only validated weaknesses; document exact evidence of access.
-3. **Escalation** — Check permissions, capabilities, and configuration before reaching for exploits.
-4. **Reporting** — Translate findings into business impact with prioritized remediation and detection ideas.
-5. **Proof of concept** — Reproduce the chain in a script so findings are verifiable.
-6. **Scope discipline** — Authorized ranges only. No destructive actions. No credential handling outside the lab.
+1. **Reconnaissance:** Verify reachability, enumerate services, map the surface before touching anything.
+2. **Foothold:** Use only validated weaknesses; document exact evidence of access.
+3. **Escalation:** Check permissions, capabilities, and configuration before reaching for exploits.
+4. **Reporting:** Translate findings into business impact with prioritized remediation and detection ideas.
+5. **Proof of concept:** Reproduce the chain in a script so findings are verifiable.
+6. **Scope discipline:** Authorized ranges only. No destructive actions. No credential handling outside the lab.
 
 ## Toolkit
 
