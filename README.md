@@ -18,22 +18,22 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
 
-### Cap — Easy Linux
+### Cap: Easy Linux
 Unauthenticated packet-capture download leaked clear-text FTP credentials, which worked on SSH; a Linux capability on Python turned a user shell into root. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/cap-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/cap-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/cap-assessment-report.md)
 
-### DoubleTake — Easy Linux
+### DoubleTake: Easy Linux
 musl/OpenSSH authentication bypass to a container shell; saved browser credentials opened SSH as another user; a Docker archive decompression flaw became host-root execution. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/doubletake-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/doubletake-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/doubletake-assessment-report.md)
 
-### DutyBound — Medium Linux
+### DutyBound: Medium Linux
 Forged boarding-pass string carried SQL injection into a sales audit insert; a privileged PostgreSQL role, shared X11 desktop, and a root service evaluating a writable CSV reached host root. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/dutybound-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/dutybound-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/dutybound-assessment-report.md)
 
-### Layover — Medium Linux
+### Layover: Medium Linux
 Open passenger Wi-Fi leaked a portal login; Craft CMS behavior injection gave a shell; a stored secret unlocked SSH; a root CUPS daemon provided final escalation. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/layover-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/layover-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/layover-assessment-report.md)
 
-### Stream — Medium Linux
+### Stream: Medium Linux
 Exposed Spring Boot heapdump revealed analytics credentials; an AIDX parser with external entities read local files; a reused Kafka credential opened SSH; a root timer executing a writable formatter completed the chain. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/stream-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/stream-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/stream-assessment-report.md)
 
-### CTF Try Out 1434 — Jeopardy arena
+### CTF Try Out 1434: Jeopardy arena
 VHDL backdoors, Gerber layer inspection, classical ciphers, per-character service oracles, and UART boot-log decoding with Logic 2 automation. Solo team, 11 of 38 flags. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-report.md)
 
 ## How I work
@@ -57,7 +57,7 @@ Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / 
 
 ## Portfolio
 
-Portfolio: otito254cyber.vercel.app — landing page, case studies, design system, and marketing copy.
+Portfolio: otito254cyber.vercel.app: landing page, case studies, design system, and marketing copy.
 
 ---
 
