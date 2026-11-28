@@ -1,7 +1,5 @@
 # otito254
 
-Design direction: taken from the portfolio's DESIGN.md (terminal-status palette, ENERGY 2 / RHYTHM 2 / MOTION 1; evidence first, no marketing layer). See the design system at otito254/otito254cyber.
-
 Authorized offensive-security lab portfolio: documented Hack The Box practice, writeups, proof-of-concept code, and stakeholder reports. Lab ranges only.
 
 ## Status
@@ -57,7 +55,7 @@ Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / 
 
 ## Portfolio
 
-Portfolio: otito254cyber.vercel.app: landing page, case studies, design system, and marketing copy.
+Portfolio: otito254cyber.vercel.app
 
 ---
 
