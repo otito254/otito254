@@ -57,7 +57,7 @@ Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / 
 
 ## Portfolio
 
-Full static portfolio: [otito254/otito254cyber](https://github.com/otito254/otito254cyber) — landing page, case studies, design system, and marketing copy.
+Portfolio: otito254cyber.vercel.app — landing page, case studies, design system, and marketing copy.
 
 ---
 
