@@ -9,7 +9,7 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | Operator | ktito254 |
 | Machines documented | 08 |
 | User + root proofs | 16 |
-| CTF arena (Try Out 1434) | 32 / 38 scenarios · 30,125 points · rank 164 |
+| CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
@@ -50,7 +50,7 @@ A client-side encrypted bundle leaked the SSO host; an incomplete deserializatio
 
 ### CTF Try Out 1434: Jeopardy arena
 
-Thirty-two scenarios solved across hardware, crypto, warmup, misc, ICS, coding, forensics, pwn, reversing, blockchain and web. Solo team, 32 of 38 flags, 30,125 points, rank 164. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-report.md)
+Thirty-eight scenarios solved across hardware, crypto, warmup, misc, ICS, coding, forensics, pwn, reversing, blockchain and web. Solo team, 38 of 38 flags, 35,825 points, rank 1. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-report.md)
 
 ## How I work
 
