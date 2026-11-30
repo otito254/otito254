@@ -7,9 +7,9 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 05 |
-| User + root proofs | 10 |
-| CTF arena (Try Out 1434) | 11 / 38 scenarios · 8,925 points · rank 483 |
+| Machines documented | 08 |
+| User + root proofs | 16 |
+| CTF arena (Try Out 1434) | 32 / 38 scenarios · 30,125 points · rank 164 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
@@ -17,22 +17,40 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
 
 ### Cap: Easy Linux
+
 Unauthenticated packet-capture download leaked clear-text FTP credentials, which worked on SSH; a Linux capability on Python turned a user shell into root. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/cap-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/cap-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/cap-assessment-report.md)
 
 ### DoubleTake: Easy Linux
+
 musl/OpenSSH authentication bypass to a container shell; saved browser credentials opened SSH as another user; a Docker archive decompression flaw became host-root execution. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/doubletake-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/doubletake-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/doubletake-assessment-report.md)
 
 ### DutyBound: Medium Linux
+
 Forged boarding-pass string carried SQL injection into a sales audit insert; a privileged PostgreSQL role, shared X11 desktop, and a root service evaluating a writable CSV reached host root. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/dutybound-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/dutybound-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/dutybound-assessment-report.md)
 
 ### Layover: Medium Linux
+
 Open passenger Wi-Fi leaked a portal login; Craft CMS behavior injection gave a shell; a stored secret unlocked SSH; a root CUPS daemon provided final escalation. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/layover-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/layover-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/layover-assessment-report.md)
 
 ### Stream: Medium Linux
+
 Exposed Spring Boot heapdump revealed analytics credentials; an AIDX parser with external entities read local files; a reused Kafka credential opened SSH; a root timer executing a writable formatter completed the chain. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/stream-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/stream-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/stream-assessment-report.md)
 
+### TwoMillion: Linux
+
+An invite-code generator allowed registration; a broken admin API granted privileges; VPN command injection gave a shell. Two independent kernel paths each delivered root. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/two-million-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/two-million-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/two-million-assessment-report.md)
+
+### Touch: Windows
+
+An exposed device API leaked the default password; dashboard HTML leaked RDP credentials; a kiosk error dialog broke isolation; a writable service plugin folder delivered SYSTEM. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/touch-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/touch-poc.sh) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/touch-assessment-report.md)
+
+### Management: Linux
+
+A client-side encrypted bundle leaked the SSO host; an incomplete deserialization patch gave pre-auth RCE; credential reuse opened SSH; a sudo wildcard in a backup tool exposed root files. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/management-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/management-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/management-assessment-report.md)
+
 ### CTF Try Out 1434: Jeopardy arena
-VHDL backdoors, Gerber layer inspection, classical ciphers, per-character service oracles, and UART boot-log decoding with Logic 2 automation. Solo team, 11 of 38 flags. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-report.md)
+
+Thirty-two scenarios solved across hardware, crypto, warmup, misc, ICS, coding, forensics, pwn, reversing, blockchain and web. Solo team, 32 of 38 flags, 30,125 points, rank 164. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-report.md)
 
 ## How I work
 
