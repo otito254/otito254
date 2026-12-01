@@ -7,14 +7,18 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 08 |
-| User + root proofs | 16 |
+| Machines documented | 09 |
+| User + root proofs | 18 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### Nimbus: Hard Linux
+
+A job submitter fetched any URL it was given; an encoded metadata address slipped past a string filter and returned credentials for one queue. The worker parsed queue bodies with an unsafe YAML loader, and a privileged CodeBuild container kept root and escaped to the host through core_pattern. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/nimbus-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/nimbus-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/nimbus-assessment-report.md)
 
 ### Cap: Easy Linux
 
@@ -46,7 +50,7 @@ An exposed device API leaked the default password; dashboard HTML leaked RDP cre
 
 ### Management: Linux
 
-A client-side encrypted bundle leaked the SSO host; an incomplete deserialization patch gave pre-auth RCE; credential reuse opened SSH; a sudo wildcard in a backup tool exposed root files. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/management-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/management-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/management-assessment-report.md)
+A client-side encrypted bundle leaked the SSO host; an incomplete deserialization patch gave pre-auth RCE; credential reuse opened SSH; a sudo wildcard in a backup tool exposed root files. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/management-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/management-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/management-assessment-report.md)
 
 ### CTF Try Out 1434: Jeopardy arena
 
