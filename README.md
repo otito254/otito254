@@ -7,14 +7,18 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 09 |
-| User + root proofs | 18 |
+| Machines documented | 10 |
+| User + root proofs | 20 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### PingPong: Insane Windows
+
+Two forests held together by a trust, and no software bug anywhere in the chain. A certificate template granted a group link for a passwordless foothold; a privileged group in the second forest let any authenticated user add themselves, and one scope change seated a foreign account, which exposed a managed service account password. An endpoint running as that account resolved XML external entities, its own shell history held the next credential, delegation reached SQL sysadmin, impersonation reached SYSTEM, and template write access finished it with a Domain Administrator certificate. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/pingpong-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/pingpong-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/pingpong-assessment-report.md)
 
 ### Nimbus: Hard Linux
 
