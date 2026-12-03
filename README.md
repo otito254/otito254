@@ -7,14 +7,18 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 12 |
-| User + root proofs | 24 |
+| Machines documented | 13 |
+| User + root proofs | 26 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### Enigma: Linux
+
+A network share readable by any host held an onboarding document with a webmail password in clear text. That mailbox named a colleague who had reused the same temporary password, and her inbox carried the support portal administrator login. The portal's electronic invoice import extracted uploaded archives using the names stored inside them and built a shell command from the result, which produced a web shell. Database credentials in the application configuration exposed a crackable hash, and the account it belonged to was the only one able to reach an automation service on loopback. That service ran as root and placed a password argument inside a single-quoted shell line. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/enigma-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/enigma-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/enigma-assessment-report.md)
 
 ### Paperwork: Linux
 
