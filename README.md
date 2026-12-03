@@ -7,14 +7,18 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 10 |
-| User + root proofs | 20 |
+| Machines documented | 11 |
+| User + root proofs | 22 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### Bedside: Medium Linux
+
+An unauthenticated research portal converted medical uploads with pdfminer.six, so a crafted PDF could name an uploaded pickle and have it executed inside the worker container. The worker could reach a development image viewer on the host gateway, and a path traversal there leaked a private SSH key. The host account's one sudo right was a trainer that loads PyTorch checkpoints with pickle enabled, from the volume the container could write, so a crafted checkpoint ran as root. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/bedside-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/bedside-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/bedside-assessment-report.md)
 
 ### PingPong: Insane Windows
 
