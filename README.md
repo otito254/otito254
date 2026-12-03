@@ -7,14 +7,18 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 11 |
-| User + root proofs | 22 |
+| Machines documented | 12 |
+| User + root proofs | 24 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### Paperwork: Linux
+
+A document intake portal accepted unauthenticated jobs over a legacy print protocol and copied the job name from the control file into a shell command. From the resulting service shell, the internal JetDirect service allowed path traversal to write an SSH key for the account that ran it. Root came from a management socket that answered an induced security violation by handing an unprivileged client an open, privileged file descriptor with an administrator password inside. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/paperwork-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/paperwork-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/paperwork-assessment-report.md)
 
 ### Bedside: Medium Linux
 
