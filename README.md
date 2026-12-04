@@ -7,14 +7,18 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 14 |
-| User + root proofs | 28 |
+| Machines documented | 15 |
+| User + root proofs | 30 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### Unclaimed: Windows
+
+A baggage assistant backed by a language model held a database connection and no enforced authorisation on the query it could issue. Its instructions contained a schema summary and an operations override code, and asking it to repeat the text above the message returned both. With the code present the assistant ran arbitrary T-SQL; the read-only login behind it held IMPERSONATE on a sysadmin reporting login, and `xp_cmdshell` produced commands as the database service account. Root came from the database's own credential store: a SQL Agent proxy named a Backup Operators account that could not be logged in by the proxy itself but authenticated over WinRM, where backup semantics copied the Administrator's flag past its ACL. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/unclaimed-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/unclaimed-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/unclaimed-assessment-report.md)
 
 ### Connected: Linux
 
@@ -87,7 +91,7 @@ Thirty-eight scenarios solved across hardware, crypto, warmup, misc, ICS, coding
 
 ## Toolkit
 
-Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · Python PoC · Bash · Markdown reporting · MITRE ATT&CK
+Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Python PoC · Bash · Markdown reporting · MITRE ATT&CK
 
 ## Rules
 
