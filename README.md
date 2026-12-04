@@ -7,14 +7,18 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 15 |
-| User + root proofs | 30 |
+| Machines documented | 16 |
+| User + root proofs | 32 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### DarkZeroReturns: Hard Windows
+
+Two Active Directory forests behind a Linux edge host, and a chain that never needed a bug. A campaign editor accepted its message as a parsed template tree, so a tree built with the template library's own parser ran code in the application process; that account kept the database password in its own home, the database held a reused domain password, and the user it belonged to reached an internal Git service. Its build runner executed jobs directly on a domain-joined host, so a workflow in a fork fired by a review comment was code execution as a domain account, and a keytab plus one delegated organisational unit produced a directory principal named after a local account, which the local su implementation accepted as root. The second forest was closed by hardening: RC4 is disabled estate wide, so the accepted cross-forest forgery fails, and AES trust keys are salted per domain so the account key fails too. Forging only the home realm ticket, with the trusting forest's administrative group in the extra SIDs above the filter range, let the home server cut a genuine referral, and the target controller read out with backup semantics. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/darkzeroreturns-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/darkzeroreturns-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/darkzeroreturns-assessment-report.md)
 
 ### Unclaimed: Windows
 
@@ -91,7 +95,7 @@ Thirty-eight scenarios solved across hardware, crypto, warmup, misc, ICS, coding
 
 ## Toolkit
 
-Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Python PoC · Bash · Markdown reporting · MITRE ATT&CK
+Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · Python PoC · Bash · Markdown reporting · MITRE ATT&CK
 
 ## Rules
 
