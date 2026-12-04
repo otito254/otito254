@@ -7,14 +7,18 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 13 |
-| User + root proofs | 26 |
+| Machines documented | 14 |
+| User + root proofs | 28 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### Connected: Linux
+
+A voice appliance exposed its administration interface and ran a FreePBX release with an unauthenticated SQL injection. The injected row became a scheduled job, the job wrote a PHP file into the document root, and the shell landed as the telephony account. Root came from a different service: a helper that ran signed module hooks as root and passed the trigger filename into them as plain text, which the backup hook spliced into a shell command. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/connected-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/connected-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/connected-assessment-report.md)
 
 ### Enigma: Linux
 
