@@ -7,14 +7,18 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 17 |
-| User + root proofs | 34 |
+| Machines documented | 18 |
+| User + root proofs | 36 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### Autopilot: Insane Windows
+
+A mail appliance fronted the directory. Its file layer let an ordinary signed in user register a storage backend, and the synchronization import dialed the address it was given, which reached the appliance's own cache. A mock peer answered the import, the object landed in the user's tree, and a WebDAV upload served through the poisoned route executed as the file service account. That account could read the appliance's configuration API, where the Postfix setting that names the helper program directory was accepted, and the next configuration commit ran a staged script as root. The appliance was dual homed, so a reverse SOCKS tunnel reached the internal estate: a controller that requires SMB signing and refuses clear text binds, and a workstation that requires neither. The administrative credential the box ships as reference material authenticated to the controller and read the second flag. The workstation profile extraction is recorded as verified rather than reproduced, and the case study says so. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/autopilot-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/autopilot-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/autopilot-assessment-report.md)
 
 ### Spindle: Easy Linux
 
@@ -99,7 +103,7 @@ Thirty-eight scenarios solved across hardware, crypto, warmup, misc, ICS, coding
 
 ## Toolkit
 
-Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · Python PoC · Bash · Markdown reporting · MITRE ATT&CK
+Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · grommunio and Seafile backends · Redis over gopher · Postfix configuration commits · chisel reverse SOCKS · LDAPS · SMB signing · Python PoC · Bash · Markdown reporting · MITRE ATT&CK
 
 ## Rules
 
