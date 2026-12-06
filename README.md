@@ -7,14 +7,18 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 16 |
-| User + root proofs | 32 |
+| Machines documented | 17 |
+| User + root proofs | 34 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### Spindle: Easy Linux
+
+A model application platform shipped with its auto login route enabled, so an unauthenticated request received a superuser session and a supported custom component ran code in the application container. The key in that container's environment authenticated to a model proxy on the host bridge, and the proxy compiles caller supplied code for its guardrail tester behind a blacklist of source names. The blacklist fell to bytecode rewriting: the forbidden attribute names were assembled at run time, a generator's name table was rewritten to load the sandbox function's globals, and the interpreter handed back its own import machinery, which ran commands as the proxy account. Root came from a loader that runs as root and reloads whenever its manifest changes, in a package directory owned by the inference account; a compiled library named as a custom operation was opened by the root process. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/spindle-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/spindle-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/spindle-assessment-report.md)
 
 ### DarkZeroReturns: Hard Windows
 
