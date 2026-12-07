@@ -10,11 +10,16 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | Machines documented | 19 |
 | User + root proofs | 38 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
+| HTB Fortress (Akerva) | 8 / 8 flags · separate track |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### Akerva: Fortress, eight flags
+
+An eight-flag fortress fell to configuration rather than to an exploit. A flag sat in an HTML comment, SNMP answered on the default community with the process table, a script refused a GET but returned its own source to a POST, and that source documented a backup job whose archive name is a UTC timestamp and whose file downloads even when the directory listing does not. The archived application source carried the account password as a plaintext hash argument. With the account, an unvalidated file-read endpoint returned anything readable, and the exposed Werkzeug debug console accepted a PIN rebuilt from machine values the application itself disclosed. Root came from sudo 1.8.21p2 and CVE-2019-18634, and the last secret was base64 followed by a Vigenere cipher. This track is kept separate from the machine portfolio: a Fortress is not a machine and its eight flags are not user and root pairs, so the machine and flag counters above do not include it. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/akerva-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/akerva-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/akerva-assessment-report.md) · [runbook](https://github.com/otito254/otito254cyber/tree/main/docs/akerva-runbook.md)
 
 ### Scaffold: Medium Windows
 
