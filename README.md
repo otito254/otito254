@@ -7,14 +7,18 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | | |
 |---|---|
 | Operator | ktito254 |
-| Machines documented | 18 |
-| User + root proofs | 36 |
+| Machines documented | 19 |
+| User + root proofs | 38 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
 Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+
+### Scaffold: Medium Windows
+
+A deployment monitor on a domain controller stored an XML settings document from an unauthenticated caller and parsed it with a live resolver, so a settings row became a file read as the monitoring service account. The file it read was the deployment share's own control configuration, which kept a live password in plaintext beside a decoy one character away and reused it on a helpdesk account. That account reached a group holding a write right scoped to the `groupType` attribute, which turned a self-membership ACE on and a quarantine deny right off, and DCOM carried the shell that WinRM refused. The share's code-signing bundles cracked to a developer, a certificate template that accepts an enrollee-supplied subject minted a packaging identity from a machine account, and a forged installer retargeted to the product the estate was waiting for was uploaded, approved, and installed by the deployment service as SYSTEM. The gate that stopped the first attempt was not a control but the service's own version comparison, which the writeup records as a property of the pipeline rather than of one host. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/scaffold-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/scaffold-poc.py) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/scaffold-assessment-report.md)
 
 ### Autopilot: Insane Windows
 
