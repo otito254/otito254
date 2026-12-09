@@ -12,6 +12,7 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | HTB Fortress (Akerva) | 8 / 8 flags · separate track |
 | HTB web challenge (XO XO Exploit) | 1 / 1 flag · separate track |
+| HTB reversing challenge (SpookyPass) | 1 / 1 flag · separate track |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
@@ -106,6 +107,10 @@ Thirty-eight scenarios solved across hardware, crypto, warmup, misc, ICS, coding
 
 A song-card service built an XML DTD from user input and parsed it with external entities enabled. A validation loop removed Drake/drizzy songs with `splice(i, 1)` and continued, so the next song slid into the unchecked slot and the keyword blocklist was skipped, not bypassed. The resulting XXE read `/flag.txt` with a self-registered account; the flag was captured and submitted. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/xo-xo-exploit-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/xo-xo-exploit-poc.py)
 
+### SpookyPass: Very Easy Reversing
+
+A small ELF password checker stores its password in plaintext in `.rodata` and, after a successful `strcmp`, assembles the flag from 26 little-endian `uint32` values in `.data`. `strings` recovers the password; a short ELF parser recovers the flag without executing the binary. The public writeup redacts both values. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/spookypass-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/spookypass-poc.py)
+
 ## How I work
 
 1. **Reconnaissance:** Verify reachability, enumerate services, map the surface before touching anything.
@@ -117,7 +122,7 @@ A song-card service built an XML DTD from user input and parsed it with external
 
 ## Toolkit
 
-Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · grommunio and Seafile backends · Redis over gopher · Postfix configuration commits · chisel reverse SOCKS · LDAPS · SMB signing · Python PoC · Bash · Markdown reporting · XML external entities · validation-loop tracing · MITRE ATT&CK
+Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · grommunio and Seafile backends · Redis over gopher · Postfix configuration commits · chisel reverse SOCKS · LDAPS · SMB signing · Python PoC · ELF analysis · static extraction · Bash · Markdown reporting · XML external entities · validation-loop tracing · MITRE ATT&CK
 
 ## Rules
 
