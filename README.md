@@ -11,11 +11,12 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | User + root proofs | 38 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | HTB Fortress (Akerva) | 8 / 8 flags · separate track |
+| HTB web challenge (XO XO Exploit) | 1 / 1 flag · separate track |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
 
-Each case study pairs a technical writeup with a proof of concept and a stakeholder-style report. Credentials and flags are redacted in public copies.
+Each case study pairs a technical writeup with a proof of concept; many also include a stakeholder-style report. Credentials and flags are redacted in public copies.
 
 ### Akerva: Fortress, eight flags
 
@@ -101,6 +102,10 @@ A client-side encrypted bundle leaked the SSO host; an incomplete deserializatio
 
 Thirty-eight scenarios solved across hardware, crypto, warmup, misc, ICS, coding, forensics, pwn, reversing, blockchain and web. Solo team, 38 of 38 flags, 35,825 points, rank 1. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-poc.md) · [report](https://github.com/otito254/otito254cyber/tree/main/docs/ctf-try-out-1434-report.md)
 
+### XO XO Exploit: Very Easy Web
+
+A song-card service built an XML DTD from user input and parsed it with external entities enabled. A validation loop removed Drake/drizzy songs with `splice(i, 1)` and continued, so the next song slid into the unchecked slot and the keyword blocklist was skipped, not bypassed. The resulting XXE read `/flag.txt` with a self-registered account; the flag was captured and submitted. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/xo-xo-exploit-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/xo-xo-exploit-poc.py)
+
 ## How I work
 
 1. **Reconnaissance:** Verify reachability, enumerate services, map the surface before touching anything.
@@ -112,7 +117,7 @@ Thirty-eight scenarios solved across hardware, crypto, warmup, misc, ICS, coding
 
 ## Toolkit
 
-Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · grommunio and Seafile backends · Redis over gopher · Postfix configuration commits · chisel reverse SOCKS · LDAPS · SMB signing · Python PoC · Bash · Markdown reporting · MITRE ATT&CK
+Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · grommunio and Seafile backends · Redis over gopher · Postfix configuration commits · chisel reverse SOCKS · LDAPS · SMB signing · Python PoC · Bash · Markdown reporting · XML external entities · validation-loop tracing · MITRE ATT&CK
 
 ## Rules
 
