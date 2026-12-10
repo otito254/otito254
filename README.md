@@ -11,7 +11,7 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | User + root proofs | 38 |
 | CTF arena (Try Out 1434) | 38 / 38 scenarios · 35,825 points · rank 1 |
 | HTB Fortress (Akerva) | 8 / 8 flags · separate track |
-| HTB web challenge (XO XO Exploit) | 1 / 1 flag · separate track |
+| HTB web challenges (XO XO Exploit, Dark Embargo) | 2 / 2 flags · separate track |
 | HTB reversing challenge (SpookyPass) | 1 / 1 flag · separate track |
 | HTB pwn challenge (True Length) | 1 / 1 flag · separate track |
 | Scope | Authorized lab ranges only |
@@ -115,6 +115,10 @@ A small ELF password checker stores its password in plaintext in `.rodata` and, 
 ### True Length: Medium Pwn
 
 A relay used `recv(..., MSG_TRUNC)` and trusted its return value as a copy length: the preview leaked PIE/libc pointers, and `normalize_packet` memcpy'd 512 bytes into a 128-byte stack buffer. A ROP chain (`pop rdi; ret`, `/bin/sh`, an alignment `ret`, `system`) gave a shell as `ctf`; the flag was captured and submitted. The public writeup withholds the flag and target address. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/true-length-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/true-length-poc.py)
+
+### Dark Embargo: Medium Web
+
+A static maintenance brochure with no PHP code was still served by Apache `mod_php`, so `session.upload_progress` ran on every request. CVE-2026-109618 left an uninitialized HashTable bucket after an OOM fatal, and CVE-2026-109619 left `PS(id)` and `PS(http_session_vars)` dangling across requests. Saturating 149 of 150 prefork workers, leaking ZendMM and libphp bases through a 600 KB `Set-Cookie`, arming the UAF with 880 nested empty-file fields, and firing a spray of fake `zend_reference` values plus a fake `zend_array` with `pDestructor = zif_system` gave `system()` execution as `www-data`; `cat /flag.txt` was read through `/var/www/html/fx`. The flag was captured; the public writeup withholds the flag and target address. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/dark-embergo-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/dark-embergo-poc.py)
 
 ## How I work
 
