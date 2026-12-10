@@ -13,6 +13,7 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | HTB Fortress (Akerva) | 8 / 8 flags · separate track |
 | HTB web challenge (XO XO Exploit) | 1 / 1 flag · separate track |
 | HTB reversing challenge (SpookyPass) | 1 / 1 flag · separate track |
+| HTB pwn challenge (True Length) | 1 / 1 flag · separate track |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
@@ -111,6 +112,10 @@ A song-card service built an XML DTD from user input and parsed it with external
 
 A small ELF password checker stores its password in plaintext in `.rodata` and, after a successful `strcmp`, assembles the flag from 26 little-endian `uint32` values in `.data`. `strings` recovers the password; a short ELF parser recovers the flag without executing the binary. The public writeup redacts both values. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/spookypass-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/spookypass-poc.py)
 
+### True Length: Medium Pwn
+
+A relay used `recv(..., MSG_TRUNC)` and trusted its return value as a copy length: the preview leaked PIE/libc pointers, and `normalize_packet` memcpy'd 512 bytes into a 128-byte stack buffer. A ROP chain (`pop rdi; ret`, `/bin/sh`, an alignment `ret`, `system`) gave a shell as `ctf`; the flag was captured and submitted. The public writeup withholds the flag and target address. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/true-length-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/true-length-poc.py)
+
 ## How I work
 
 1. **Reconnaissance:** Verify reachability, enumerate services, map the surface before touching anything.
@@ -122,7 +127,7 @@ A small ELF password checker stores its password in plaintext in `.rodata` and, 
 
 ## Toolkit
 
-Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · grommunio and Seafile backends · Redis over gopher · Postfix configuration commits · chisel reverse SOCKS · LDAPS · SMB signing · Python PoC · ELF analysis · static extraction · Bash · Markdown reporting · XML external entities · validation-loop tracing · MITRE ATT&CK
+Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · grommunio and Seafile backends · Redis over gopher · Postfix configuration commits · chisel reverse SOCKS · LDAPS · SMB signing · Python PoC · MSG_TRUNC length confusion · ROP · stack overflow · ELF analysis · static extraction · Bash · Markdown reporting · XML external entities · validation-loop tracing · MITRE ATT&CK
 
 ## Rules
 
