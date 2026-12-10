@@ -15,6 +15,7 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | HTB reversing challenge (SpookyPass) | 1 / 1 flag · separate track |
 | HTB pwn challenge (True Length) | 1 / 1 flag · separate track |
 | HTB hardware challenge (GroundControl) | n/a / 1 flag · separate track |
+| HTB misc challenge (Phosphor Ghost) | n/a / 1 flag · separate track |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
@@ -125,6 +126,10 @@ A static maintenance brochure with no PHP code was still served by Apache `mod_p
 
 A pcap of an earlier MAVLink operator session contains a `DO_REPOSITION` to a point 1 km at 300 degrees from a four-waypoint square. The live telemetry gives no waypoint, fence, or hint; replaying the command on the live drone reaches the cached objective, where a `STATUSTEXT` carries the flag. The flag was captured and submitted; the public writeup withholds the flag, the spawned target address, and the captured STATUSTEXT output. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/groundcontrol-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/groundcontrol-poc.py)
 
+### Phosphor Ghost: Medium Misc
+
+A 683-byte `PHOS` VRAM snapshot packs a 64-entry 8×8 glyph table and two index strings. The first string decodes to `SIGNAL LOST`; the second is XORed with `0x10` to a flag. The flag was recovered and withheld; the public writeup does not contain it and the PoC has no hardcoded flag. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/phosphor-ghost-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/phosphor-ghost-poc.py)
+
 ## How I work
 
 1. **Reconnaissance:** Verify reachability, enumerate services, map the surface before touching anything.
@@ -136,7 +141,7 @@ A pcap of an earlier MAVLink operator session contains a `DO_REPOSITION` to a po
 
 ## Toolkit
 
-Nmap · Wireshark / tshark · MAVLink / pymavlink · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · grommunio and Seafile backends · Redis over gopher · Postfix configuration commits · chisel reverse SOCKS · LDAPS · SMB signing · Python PoC · MSG_TRUNC length confusion · ROP · stack overflow · ELF analysis · static extraction · Bash · Markdown reporting · XML external entities · validation-loop tracing · MITRE ATT&CK
+Nmap · Wireshark / tshark · MAVLink / pymavlink · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · grommunio and Seafile backends · Redis over gopher · Postfix configuration commits · chisel reverse SOCKS · LDAPS · SMB signing · Python PoC · MSG_TRUNC length confusion · ROP · stack overflow · ELF analysis · static extraction · PHOS format · bitmap font extraction · single-byte XOR · Bash · Markdown reporting · XML external entities · validation-loop tracing · MITRE ATT&CK
 
 ## Rules
 
