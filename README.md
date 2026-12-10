@@ -114,7 +114,7 @@ A small ELF password checker stores its password in plaintext in `.rodata` and, 
 
 ### True Length: Medium Pwn
 
-A relay used `recv(..., MSG_TRUNC)` and trusted its return value as a copy length: the preview leaked PIE/libc pointers, and `normalize_packet` memcpy'd 512 bytes into a 128-byte stack buffer. A ROP chain (`pop rdi; ret`, `/bin/sh`, an alignment `ret`, `system`) gave a shell as `ctf`; the flag was captured and submitted. The public writeup withholds the flag and target address. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/true-length-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/true-length-poc.py)
+A relay used `recv(..., MSG_TRUNC)` and trusted its return value as a copy length: the preview leaked PIE/libc pointers, and `normalize_packet` memcpy'd 512 bytes into a 128-byte stack buffer. A ROP chain (`pop rdi; ret`, `/bin/sh`, an alignment `ret`, `system`) gave a shell as `ctf`; the flag was captured. The public writeup withholds the flag and target address. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/true-length-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/true-length-poc.py)
 
 ## How I work
 
