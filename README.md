@@ -14,6 +14,7 @@ Authorized offensive-security lab portfolio: documented Hack The Box practice, w
 | HTB web challenges (XO XO Exploit, Dark Embargo) | 2 / 2 flags · separate track |
 | HTB reversing challenge (SpookyPass) | 1 / 1 flag · separate track |
 | HTB pwn challenge (True Length) | 1 / 1 flag · separate track |
+| HTB hardware challenge (GroundControl) | n/a / 1 flag · separate track |
 | Scope | Authorized lab ranges only |
 
 ## Featured case studies
@@ -120,6 +121,10 @@ A relay used `recv(..., MSG_TRUNC)` and trusted its return value as a copy lengt
 
 A static maintenance brochure with no PHP code was still served by Apache `mod_php`, so `session.upload_progress` ran on every request. CVE-2026-109618 left an uninitialized HashTable bucket after an OOM fatal, and CVE-2026-109619 left `PS(id)` and `PS(http_session_vars)` dangling across requests. Saturating 149 of 150 prefork workers, leaking ZendMM and libphp bases through a 600 KB `Set-Cookie`, arming the UAF with 880 nested empty-file fields, and firing a spray of fake `zend_reference` values plus a fake `zend_array` with `pDestructor = zif_system` gave `system()` execution as `www-data`; `cat /flag.txt` was read through `/var/www/html/fx`. The flag was captured; the public writeup withholds the flag and target address. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/dark-embergo-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/dark-embergo-poc.py)
 
+### GroundControl: Medium Hardware
+
+A pcap of an earlier MAVLink operator session contains a `DO_REPOSITION` to a point 1 km at 300 degrees from a four-waypoint square. The live telemetry gives no waypoint, fence, or hint; replaying the command on the live drone reaches the cached objective, where a `STATUSTEXT` carries the flag. The flag was captured and submitted; the public writeup withholds the flag, the spawned target address, and the captured STATUSTEXT output. [writeup](https://github.com/otito254/otito254cyber/tree/main/docs/groundcontrol-writeup.md) · [PoC](https://github.com/otito254/otito254cyber/tree/main/docs/groundcontrol-poc.py)
+
 ## How I work
 
 1. **Reconnaissance:** Verify reachability, enumerate services, map the surface before touching anything.
@@ -131,7 +136,7 @@ A static maintenance brochure with no PHP code was still served by Apache `mod_p
 
 ## Toolkit
 
-Nmap · Wireshark / tshark · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · grommunio and Seafile backends · Redis over gopher · Postfix configuration commits · chisel reverse SOCKS · LDAPS · SMB signing · Python PoC · MSG_TRUNC length confusion · ROP · stack overflow · ELF analysis · static extraction · Bash · Markdown reporting · XML external entities · validation-loop tracing · MITRE ATT&CK
+Nmap · Wireshark / tshark · MAVLink / pymavlink · cURL · Paramiko · Linux capabilities · Nikto / ffuf · OpenVPN · MSSQL / T-SQL · SQL Agent credential review · WinRM · Kerberos trusts and ticket forging · Gitea Actions · SMB backup semantics · grommunio and Seafile backends · Redis over gopher · Postfix configuration commits · chisel reverse SOCKS · LDAPS · SMB signing · Python PoC · MSG_TRUNC length confusion · ROP · stack overflow · ELF analysis · static extraction · Bash · Markdown reporting · XML external entities · validation-loop tracing · MITRE ATT&CK
 
 ## Rules
 
